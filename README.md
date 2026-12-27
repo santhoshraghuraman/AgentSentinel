@@ -10,7 +10,7 @@
 [![React 19](https://img.shields.io/badge/React-19.2%2B-61DAFB.svg?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8%2B-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.3%2B-646CFF.svg?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Pytest Suite](https://img.shields.io/badge/pytest-523%20passed%20%7C%20100%25-brightgreen.svg?logo=pytest&logoColor=white)](tests/)
+[![Pytest Suite](https://img.shields.io/badge/pytest-523%20passed-brightgreen.svg?logo=pytest&logoColor=white)](tests/)
 [![Architecture](https://img.shields.io/badge/Architecture-M1--M12%20Reference%20Monitor-indigo.svg)](docs/architecture.md)
 [![License: Academic](https://img.shields.io/badge/License-Academic%20Research-slate.svg)](#license)
 
